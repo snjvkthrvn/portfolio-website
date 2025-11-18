@@ -1,3 +1,5 @@
+"use client";
+
 import Hero from "@/components/Hero";
 import SectionHeader from "@/components/SectionHeader";
 import SkillsGrid from "@/components/SkillsGrid";
@@ -255,7 +257,7 @@ export default function Home() {
                 Computer Science & Data Science Double Major
               </h3>
               <p className="text-gray-300 leading-relaxed mb-4">
-                I'm a passionate software engineer and data scientist currently
+                I&apos;m a passionate software engineer and data scientist currently
                 pursuing a double major in Computer Science and Data Science at
                 Rutgers University. My work focuses on building intelligent
                 systems that solve real-world problems through clean code,
@@ -272,8 +274,8 @@ export default function Home() {
                 <li>Distributed systems and optimization</li>
               </ul>
               <p className="text-gray-300 leading-relaxed">
-                I'm always excited to work on challenging projects that combine
-                cutting-edge technology with practical applications, whether it's
+                I&apos;m always excited to work on challenging projects that combine
+                cutting-edge technology with practical applications, whether it&apos;s
                 building full-stack applications, training deep learning models,
                 or optimizing system performance.
               </p>
@@ -387,7 +389,7 @@ export default function Home() {
             className="glass rounded-lg p-8 md:p-12 text-center"
           >
             <p className="text-gray-300 mb-8 text-lg leading-relaxed">
-              I'm always open to discussing new opportunities, interesting
+              I&apos;m always open to discussing new opportunities, interesting
               projects, or just having a conversation about technology and
               innovation. Feel free to reach out!
             </p>

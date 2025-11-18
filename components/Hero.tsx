@@ -83,7 +83,7 @@ export default function Hero() {
             transition={{ duration: 0.6 }}
           >
             <h1 className="text-5xl md:text-7xl font-bold mb-6">
-              Hi, I'm{" "}
+              Hi, I&apos;m{" "}
               <span className="gradient-text">Sanjeev</span>
               <br />
               <span className="text-4xl md:text-6xl font-light">
